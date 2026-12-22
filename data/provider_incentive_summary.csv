@@ -1,0 +1,8 @@
+country_id,wb_region,n_hospitals_scored,surgery_subsidised,transport_reaching_pathway,counselling_beyond_basic,glasses_subsidised,incentive_score
+SA-1,South Asia,49,1.0,0.9847,0.9796,0.7755,0.934949
+SA-2,South Asia,27,0.8889,0.4537,0.0,1.0,0.585648
+SA-3,South Asia,12,0.9167,1.0,1.0,1.0,0.979167
+SSA-1,Sub-Saharan Africa,4,0.75,0.125,0.25,0.0,0.28125
+SSA-2,Sub-Saharan Africa,3,0.6667,0.1667,0.6667,0.0,0.375
+SSA-3,Sub-Saharan Africa,1,1.0,1.0,1.0,1.0,1.0
+SSA-4,Sub-Saharan Africa,1,1.0,0.5,1.0,1.0,0.875

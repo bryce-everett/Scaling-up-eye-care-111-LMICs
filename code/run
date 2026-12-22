@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# Runs the replication package from the code folder (same as: Rscript run_CO.R).
+set -ex
+Rscript run_CO.R
